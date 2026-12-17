@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Daniele Rossi e Adele Bianchi invitano a celebrare il loro matrimonio a Borgo Esempio il 18 settembre 2027.">
+  <title>Daniele & Adele | 18 settembre 2027</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500;1,6..96,600&family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Vai al contenuto</a>
+  <div class="page-shell">
+    <div class="grain"></div>
+
+    <header class="hero">
+      <div class="hero__backdrop"></div>
+      <div class="hero__content">
+        <h1 class="reveal reveal-delay-1">Daniele & Adele</h1>
+        <p class="hero__surname reveal reveal-delay-2">Rossi • Bianchi</p>
+        <p class="hero__lead reveal reveal-delay-2">
+          Una giornata tra le colline, la luce di fine estate e le persone che amiamo.
+        </p>
+        <p class="hero__date reveal reveal-delay-3">Sabato 18 Settembre 2027 • Borgo Esempio</p>
+      </div>
+    </header>
+
+    <main class="content" id="main-content">
+      <section class="section section--intro">
+        <div class="section-heading">
+          <p class="section-kicker">La giornata</p>
+          <h2>Informazioni per la giornata.</h2>
+          <p class="section-heading__lead">
+            La cerimonia si terrà a Borgo Esempio nella chiesa di Santa Maria. Dopo la celebrazione ci
+            sposteremo a Villa Esempio per il pranzo e i festeggiamenti.
+          </p>
+        </div>
+
+        <div class="intro-grid">
+          <article class="info-card">
+            <p class="info-card__label">Cerimonia</p>
+            <div class="info-card__media">
+              <img src="assets/images/cerimonia.jpg" alt="Antico portone in legno in una facciata di pietra"
+                width="1200" height="900" loading="lazy">
+            </div>
+            <h3>Chiesa di Santa Maria</h3>
+            <div class="detail-list">
+              <div class="detail-list__row">
+                <p class="detail-list__label">Orario</p>
+                <p class="detail-list__value">11:00</p>
+              </div>
+              <div class="detail-list__row">
+                <p class="detail-list__label">Luogo</p>
+                <p class="detail-list__value">Chiesa di Santa Maria, Piazza Esempio 1, 00000 Borgo Esempio</p>
+              </div>
+              <div class="detail-list__row">
+                <p class="detail-list__label">Nota</p>
+                <p class="detail-list__value">La chiesa si trova nel centro del borgo e sarà il primo momento della
+                  giornata insieme.</p>
+              </div>
+            </div>
+            <div class="info-card__actions">
+              <a class="text-link" href="https://www.google.com/maps" target="_blank" rel="noreferrer">
+                Apri la mappa
+              </a>
+            </div>
+          </article>
+
+          <article class="info-card info-card--highlight">
+            <p class="info-card__label">Ricevimento</p>
+            <div class="info-card__media">
+              <img src="assets/images/ricevimento.jpg" alt="Villa tra i cipressi in una luce calda"
+                width="1200" height="900" loading="lazy">
+            </div>
+            <h3>Villa Esempio</h3>
+            <div class="detail-list">
+              <div class="detail-list__row">
+                <p class="detail-list__label">Orario</p>
+                <p class="detail-list__value">Dopo la cerimonia</p>
+              </div>
+              <div class="detail-list__row">
+                <p class="detail-list__label">Luogo</p>
+                <p class="detail-list__value">Villa Esempio, Via delle Colline 1, 00000 Borgo Esempio</p>
+              </div>
+              <div class="detail-list__row">
+                <p class="detail-list__label">Nota</p>
+                <p class="detail-list__value">Pranzo, brindisi e tempo insieme tra le colline.</p>
+              </div>
+            </div>
+            <div class="info-card__actions">
+              <a class="text-link" href="https://www.google.com/maps" target="_blank" rel="noreferrer">
+                Apri la mappa
+              </a>
+              <a class="text-link text-link--push-right" href="https://example.com/" target="_blank"
+                rel="noreferrer">
+                Villa Esempio
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--gift" id="regalo">
+        <div class="gift-card">
+          <p class="section-kicker">Un pensiero per noi</p>
+          <h2>La vostra presenza sarà il regalo più bello.</h2>
+          <p class="gift-card__copy">
+            Per chi desidera farci un regalo, un contributo per il nostro viaggio di nozze sarà molto gradito.
+          </p>
+
+          <div class="iban-box">
+            <p class="iban-box__label">Intestatario</p>
+            <p class="iban-box__value iban-box__value--compact">Daniele Rossi</p>
+            <p class="iban-box__label">IBAN</p>
+            <p class="iban-box__value" id="iban-value">IT00 X000 0000 0000 0000 0000 000</p>
+            <button class="copy-button" type="button" data-copy-target="iban-value">
+              Copia IBAN
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--photos" id="foto">
+        <div class="gift-card">
+          <p class="section-kicker">Foto della giornata</p>
+          <h2>Condividete con noi i vostri scatti.</h2>
+          <p class="gift-card__copy">
+            Possiamo raccogliere qui le foto e i video della giornata tramite un album condiviso Google Foto.
+          </p>
+
+          <div class="iban-box">
+            <p class="iban-box__label">Album condiviso</p>
+            <a class="copy-button copy-button--link is-disabled" rel="noreferrer" aria-disabled="true" tabindex="-1">
+              Album non ancora disponibile
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--contacts" id="contatti">
+        <div class="section-heading">
+          <p class="section-kicker">Contatti utili</p>
+          <h2>Per informazioni o necessità.</h2>
+          <p class="section-heading__lead">
+            Per qualsiasi informazione pratica, per eventuali aggiornamenti o per segnalarci intolleranze alimentari,
+            allergie o esigenze particolari, potete contattarci ai recapiti qui sotto.
+          </p>
+          <p class="section-heading__lead">
+            È gentilmente richiesta conferma della presenza entro luglio.
+          </p>
+        </div>
+
+        <div class="intro-grid intro-grid--contacts">
+          <article class="info-card">
+            <h3>Daniele</h3>
+            <div class="detail-list">
+              <div class="detail-list__row">
+                <p class="detail-list__label">Telefono</p>
+                <div class="detail-list__value detail-list__value--contact">
+                  <a class="contact-link" href="tel:+390000000001">+39 000 0000001</a>
+                  <a class="whatsapp-link" href="https://wa.me/390000000001" target="_blank" rel="noreferrer"
+                    aria-label="Scrivi a Daniele su WhatsApp">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M19.05 4.94A9.77 9.77 0 0 0 12.09 2C6.67 2 2.27 6.39 2.27 11.81c0 1.73.45 3.42 1.31 4.91L2 22l5.43-1.51a9.8 9.8 0 0 0 4.67 1.19h.01c5.42 0 9.82-4.4 9.82-9.82 0-2.62-1.02-5.08-2.88-6.92ZM12.1 20.02h-.01a8.14 8.14 0 0 1-4.15-1.13l-.3-.18-3.22.9.86-3.14-.2-.32a8.15 8.15 0 0 1-1.26-4.34 8.19 8.19 0 0 1 8.19-8.18 8.1 8.1 0 0 1 5.8 2.4 8.14 8.14 0 0 1 2.39 5.79 8.18 8.18 0 0 1-8.1 8.2Zm4.49-6.11c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.53.06-.25-.12-1.05-.39-2-1.25-.74-.66-1.24-1.47-1.38-1.72-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.66.31-.23.24-.86.84-.86 2.05 0 1.21.88 2.39 1 2.55.12.16 1.73 2.65 4.2 3.72.59.26 1.05.41 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.18.21-.58.21-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="info-card">
+            <h3>Adele</h3>
+            <div class="detail-list">
+              <div class="detail-list__row">
+                <p class="detail-list__label">Telefono</p>
+                <div class="detail-list__value detail-list__value--contact">
+                  <a class="contact-link" href="tel:+390000000002">+39 000 0000002</a>
+                  <a class="whatsapp-link" href="https://wa.me/390000000002" target="_blank" rel="noreferrer"
+                    aria-label="Scrivi a Adele su WhatsApp">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M19.05 4.94A9.77 9.77 0 0 0 12.09 2C6.67 2 2.27 6.39 2.27 11.81c0 1.73.45 3.42 1.31 4.91L2 22l5.43-1.51a9.8 9.8 0 0 0 4.67 1.19h.01c5.42 0 9.82-4.4 9.82-9.82 0-2.62-1.02-5.08-2.88-6.92ZM12.1 20.02h-.01a8.14 8.14 0 0 1-4.15-1.13l-.3-.18-3.22.9.86-3.14-.2-.32a8.15 8.15 0 0 1-1.26-4.34 8.19 8.19 0 0 1 8.19-8.18 8.1 8.1 0 0 1 5.8 2.4 8.14 8.14 0 0 1 2.39 5.79 8.18 8.18 0 0 1-8.1 8.2Zm4.49-6.11c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.53.06-.25-.12-1.05-.39-2-1.25-.74-.66-1.24-1.47-1.38-1.72-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.66.31-.23.24-.86.84-.86 2.05 0 1.21.88 2.39 1 2.55.12.16 1.73 2.65 4.2 3.72.59.26 1.05.41 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.18.21-.58.21-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <p class="footer-note">Con affetto, Daniele & Adele</p>
+    </main>
+  </div>
+
+  <button class="back-to-top" type="button" aria-label="Torna in cima alla pagina">
+    Torna su
+  </button>
+  <script src="script.js"></script>
+</body>
+
+</html>
