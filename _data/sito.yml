@@ -1,0 +1,51 @@
+sposi:
+  nome_1: Daniele
+  cognome_1: Rossi
+  nome_2: Adele
+  cognome_2: Bianchi
+evento:
+  data: "2027-09-18"
+  citta: Borgo Esempio
+  frase: Una giornata tra le colline, la luce di fine estate e le persone che amiamo.
+  foto_copertina: /assets/images/hero.jpg
+  foto_sfondo: /assets/images/sfondo.jpg
+giornata:
+  titolo: Informazioni per la giornata.
+  testo: La cerimonia si terrà a Borgo Esempio nella chiesa di Santa Maria. Dopo la celebrazione ci sposteremo a Villa Esempio per il pranzo e i festeggiamenti.
+cerimonia:
+  nome: Chiesa di Santa Maria
+  foto: /assets/images/cerimonia.jpg
+  orario: "11:00"
+  indirizzo: Chiesa di Santa Maria, Piazza Esempio 1, 00000 Borgo Esempio
+  nota: La chiesa si trova nel centro del borgo e sarà il primo momento della giornata insieme.
+  link_mappa: https://www.google.com/maps
+  link_sito: ""
+ricevimento:
+  nome: Villa Esempio
+  foto: /assets/images/ricevimento.jpg
+  orario: Dopo la cerimonia
+  indirizzo: Villa Esempio, Via delle Colline 1, 00000 Borgo Esempio
+  nota: Pranzo, brindisi e tempo insieme tra le colline.
+  link_mappa: https://www.google.com/maps
+  link_sito: https://example.com/
+regalo:
+  mostra: true
+  titolo: La vostra presenza sarà il regalo più bello.
+  testo: Per chi desidera farci un regalo, un contributo per il nostro viaggio di nozze sarà molto gradito.
+  intestatario: Daniele Rossi
+  iban: IT00 X000 0000 0000 0000 0000 000
+album:
+  mostra: true
+  titolo: Condividete con noi i vostri scatti.
+  testo: Possiamo raccogliere qui le foto e i video della giornata tramite un album condiviso Google Foto.
+  link: ""
+contatti:
+  mostra: true
+  titolo: Per informazioni o necessità.
+  testo: Per qualsiasi informazione pratica, per eventuali aggiornamenti o per segnalarci intolleranze alimentari, allergie o esigenze particolari, potete contattarci ai recapiti qui sotto.
+  conferma: È gentilmente richiesta conferma della presenza entro luglio.
+  persone:
+    - nome: Daniele
+      telefono: +39 000 0000001
+    - nome: Adele
+      telefono: +39 000 0000002

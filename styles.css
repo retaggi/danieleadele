@@ -93,7 +93,7 @@ button {
   z-index: -2;
   background:
     linear-gradient(rgba(250, 245, 238, 0.42), rgba(243, 236, 226, 0.62)),
-    url("assets/images/sfondo.jpg") center/cover;
+    var(--foto-sfondo) center/cover;
   transform: scale(1.04);
 }
 
@@ -135,7 +135,7 @@ button {
   box-shadow: var(--shadow-card);
   background:
     linear-gradient(rgba(27, 24, 21, 0.14), rgba(27, 24, 21, 0.34)),
-    url("assets/images/hero.jpg") center/cover;
+    var(--foto-copertina) center/cover;
 }
 
 .hero__backdrop::after {
@@ -636,7 +636,7 @@ button:focus-visible {
   .page-shell::before {
     background:
       linear-gradient(rgba(250, 245, 238, 0.5), rgba(243, 236, 226, 0.7)),
-      url("assets/images/sfondo.jpg") center/cover;
+      var(--foto-sfondo) center/cover;
   }
 
   .hero {

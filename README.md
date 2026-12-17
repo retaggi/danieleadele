@@ -1,13 +1,13 @@
 # Wedding Page
 
-Pagina statica per il matrimonio di Daniele e Adele (https://danieleadele.it).
+Sito del matrimonio di Daniele e Adele (https://danieleadele.it).
 
-> I dati presenti (cognomi, data, luoghi, IBAN, telefoni) e le foto sono segnaposto da sostituire.
+> I dati e le foto iniziali sono segnaposto da sostituire.
 
-## Development
+## Modificare i contenuti
 
-```bash
-python -m http.server 4444
-```
+Dal pannello [Pages CMS](https://app.pagescms.org), voce "Contenuti del sito".
+I dati sono in `_data/sito.yml`, i campi del pannello in `.pages.yml`.
+A ogni salvataggio GitHub Pages rigenera il sito con Jekyll.
 
 Foto segnaposto: [Lorem Picsum](https://picsum.photos) (Unsplash).

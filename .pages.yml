@@ -1,0 +1,102 @@
+media:
+  input: assets/images
+  output: /assets/images
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+  maxsize: 10MB
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: sito
+    label: Contenuti del sito
+    type: file
+    path: _data/sito.yml
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: sposi
+        label: Sposi
+        type: object
+        fields:
+          - { name: nome_1, label: Nome (primo), type: string, required: true }
+          - { name: cognome_1, label: Cognome (primo), type: string, required: true }
+          - { name: nome_2, label: Nome (secondo), type: string, required: true }
+          - { name: cognome_2, label: Cognome (secondo), type: string, required: true }
+      - name: evento
+        label: Data e copertina
+        type: object
+        fields:
+          - name: data
+            label: Data del matrimonio
+            type: date
+            required: true
+            description: Il giorno della settimana viene calcolato da solo.
+            options: { format: yyyy-MM-dd }
+          - { name: citta, label: Città, type: string, required: true }
+          - { name: frase, label: Frase di benvenuto, type: text }
+          - { name: foto_copertina, label: Foto di copertina, type: image, required: true, description: Meglio orizzontale. }
+          - { name: foto_sfondo, label: Foto di sfondo della pagina, type: image, required: true }
+      - name: giornata
+        label: La giornata
+        type: object
+        fields:
+          - { name: titolo, label: Titolo, type: string, required: true }
+          - { name: testo, label: Testo, type: text }
+      - name: cerimonia
+        label: Cerimonia
+        type: object
+        fields: &luogo
+          - { name: nome, label: Nome del luogo, type: string, required: true }
+          - { name: foto, label: Foto, type: image }
+          - { name: orario, label: Orario, type: string }
+          - { name: indirizzo, label: Indirizzo, type: string }
+          - { name: nota, label: Nota, type: text }
+          - { name: link_mappa, label: Link Google Maps, type: string, description: Lascia vuoto per nascondere il link. }
+          - { name: link_sito, label: Sito del luogo, type: string, description: Lascia vuoto per nascondere il link. }
+      - name: ricevimento
+        label: Ricevimento
+        type: object
+        fields: *luogo
+      - name: regalo
+        label: Regalo
+        type: object
+        fields:
+          - { name: mostra, label: Mostra questa sezione, type: boolean }
+          - { name: titolo, label: Titolo, type: string }
+          - { name: testo, label: Testo, type: text }
+          - { name: intestatario, label: Intestatario del conto, type: string }
+          - { name: iban, label: IBAN, type: string, description: Sarà visibile a tutti. }
+      - name: album
+        label: Album foto
+        type: object
+        fields:
+          - { name: mostra, label: Mostra questa sezione, type: boolean }
+          - { name: titolo, label: Titolo, type: string }
+          - { name: testo, label: Testo, type: text }
+          - { name: link, label: Link all'album condiviso, type: string, description: Se vuoto il sito mostra "Album non ancora disponibile". }
+      - name: contatti
+        label: Contatti
+        type: object
+        fields:
+          - { name: mostra, label: Mostra questa sezione, type: boolean }
+          - { name: titolo, label: Titolo, type: string }
+          - { name: testo, label: Testo, type: text }
+          - { name: conferma, label: Richiesta di conferma, type: text }
+          - name: persone
+            label: Persone da contattare
+            type: object
+            list: true
+            fields:
+              - { name: nome, label: Nome, type: string, required: true }
+              - name: telefono
+                label: Telefono
+                type: string
+                required: true
+                description: "Con prefisso, per esempio +39 333 1234567. Sarà visibile a tutti."
+                pattern:
+                  regex: '^\+[0-9 ]+$'
+                  message: "Usa solo cifre e spazi, iniziando con + e il prefisso."
