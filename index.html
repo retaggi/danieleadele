@@ -133,7 +133,7 @@
             <p class="iban-box__label">Intestatario</p>
             <p class="iban-box__value iban-box__value--compact">{{ s.regalo.intestatario | escape }}</p>
             <p class="iban-box__label">IBAN</p>
-            <p class="iban-box__value" id="iban-value">{{ s.regalo.iban | escape }}</p>
+            <p class="iban-box__value" id="iban-value">{{ s.regalo.iban | remove: " " | escape }}</p>
             <button class="copy-button" type="button" data-copy-target="iban-value">
               Copia IBAN
             </button>

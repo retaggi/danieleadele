@@ -500,6 +500,19 @@ h3 {
   word-break: break-word;
 }
 
+/* IBAN sempre su una riga: il testo si adatta alla larghezza del riquadro. */
+@supports (font-size: 1cqi) {
+  .iban-box {
+    container-type: inline-size;
+  }
+
+  .iban-box #iban-value {
+    font-size: min(1.44rem, 5.3cqi);
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+}
+
 .iban-box__value--compact {
   margin-bottom: 16px;
   font-size: 1.14rem;
