@@ -79,7 +79,15 @@
               {%- if l.orario and l.orario != "" %}
               <div class="detail-list__row">
                 <p class="detail-list__label">Orario</p>
-                <p class="detail-list__value">{{ l.orario | escape }}</p>
+                {%- comment -%} YAML legge 17:00 come numero di minuti (1020): lo riporta a ore e minuti. {%- endcomment -%}
+                {%- assign orario = l.orario -%}
+                {%- assign orario_num = l.orario | plus: 0 -%}
+                {%- if orario_num == l.orario and orario_num >= 60 -%}
+                {%- assign ore = orario_num | divided_by: 60 | floor -%}
+                {%- assign minuti = orario_num | modulo: 60 | floor | prepend: "0" | slice: -2, 2 -%}
+                {%- assign orario = ore | append: ":" | append: minuti -%}
+                {%- endif %}
+                <p class="detail-list__value">{{ orario | escape }}</p>
               </div>
               {%- endif %}
               {%- if l.indirizzo and l.indirizzo != "" %}
