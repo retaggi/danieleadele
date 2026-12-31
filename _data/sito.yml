@@ -45,7 +45,7 @@ regalo:
   mostra: true
   titolo: La vostra presenza sarà il regalo più bello.
   testo: >-
-    Per chi lo desidera un contributo per il nostro viaggio di nozze sarà molto
+    Per chi lo desidera, un contributo per il nostro viaggio di nozze sarà molto
     gradito.
   intestatario: "Adele Barbanera "
   iban: IT49H0367401600000422714211
@@ -63,7 +63,7 @@ contatti:
     Per qualsiasi informazione pratica, per eventuali aggiornamenti o per
     segnalarci intolleranze alimentari, allergie o esigenze particolari, potete
     contattarci ai recapiti qui sotto.
-  conferma: È gentilmente richiesta conferma della presenza entro Maggio.
+  conferma: È gentilmente richiesta conferma della presenza entro il 15/05/2027.
   persone:
     - nome: Daniele
       telefono: +39 3391290048
